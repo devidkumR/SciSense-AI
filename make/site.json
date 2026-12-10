@@ -1,0 +1,10 @@
+{
+  "description": "Analyze scientific datasets, visualize trends, train prediction models, and generate reports in one workspace for students, researchers, and data analysts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
